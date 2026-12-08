@@ -1,7 +1,78 @@
 {
-  "header_subnote": "All one hour long photography sessions include 10 edited images of your choosing and include free travel within 30 minutes.",
+  "header_eyebrow": "Services & Pricing",
   "header_heading": "Photography Menu",
+  "header_intro": "I always accept unique session concepts that are special to your wants and needs! Contact me to inquire about a personalized session to fit you!",
+  "header_subnote": "All one hour long photography sessions include 10 edited images of your choosing and include free travel within 30 minutes.",
+  "services": [
+    {
+      "name": "Senior Portraits",
+      "price": "$275",
+      "image": "/src/assets/uploads/dsc_0469.jpg",
+      "alt": "A high school senior in a white dress sitting in a sunlit field of wildflowers.",
+      "description": "A senior portrait session includes 1 hour of coverage at 1-2 locations and 10 edited images. I'd love to get to know your senior, and to make their photos uniquely them! ",
+      "link": ""
+    },
+    {
+      "name": "Couples",
+      "price": "$275",
+      "image": "/src/assets/uploads/dsc_6486-enhanced-nr.jpg",
+      "alt": "A couple embracing in front of a weathered grey barn.",
+      "description": "A couples session includes 1 hour of coverage at 1-2 locations between 2 people and 10 edited images. I would love to capture your love story!",
+      "link": ""
+    },
+    {
+      "name": "Engagement",
+      "price": "$275",
+      "image": "/src/assets/uploads/dsc_2590.jpg",
+      "alt": "A close up of an engaged couple's hands showing the engagement ring.",
+      "description": "An engagement session includes 1 hour of coverage at 1-2 locations  between two people and 10  edited images. There is nothing more I'd rather do than capture this special time in your life as you begin the rest of your lives together! Congratulations on our engagement!",
+      "link": ""
+    },
+    {
+      "name": "Family",
+      "price": "$300",
+      "image": "/src/assets/uploads/dsc_0351-2.jpg",
+      "alt": "A family of four with two young children together outdoors in the mountains.",
+      "description": "A family session includes 1 hour of shooting time for up to 5 people at 1 location and 10 edited images. Each additional person added to the photoshoot is an additional $25. I can't wait to meet your special family!",
+      "link": ""
+    },
+    {
+      "name": "Maternity",
+      "price": "$275",
+      "image": "/src/assets/uploads/dsc_8142.jpg",
+      "alt": "An expecting couple holding an ultrasound photo in a field.",
+      "description": "A maternity session includes 1 hour of coverage at 1 location and 10 edited images. This session includes up to 4 people, and additional people can be added at $25 per person. Congratulations mama!",
+      "link": ""
+    },
+    {
+      "name": "Pet Photography",
+      "price": "$250",
+      "image": "/src/assets/uploads/screenshot-2026-07-09-at-8.34.19 pm.png",
+      "alt": "A woman kissing her small dog outdoors.",
+      "description": "Pet photography includes 1 hour of coverage at 1 location and 10 edited images. This shoot includes 2 people and your pup (up to 2). Additional people may be added at $25 per person. No one is more pet obsessed than me! ",
+      "link": ""
+    },
+    {
+      "name": "Events & Parties",
+      "price": "$325",
+      "image": "/src/assets/uploads/dsc_6653.jpg",
+      "alt": "An elegant event table setup with floral arrangements and greenery.",
+      "description": "Events include 2 hours of coverage at 1 location and all edited images. Whether it's a birthday party, bridal shower, sporting event, or even an anniversary, I'd love to photograph it! Additional event coverage may also be added to your day at $75 per hour.",
+      "link": ""
+    },
+    {
+      "name": "Seasonal Mini Sessions",
+      "price": "Minis & Pay What You Can Minis",
+      "image": "/src/assets/uploads/screenshot-2026-07-06-at-3.06.34 pm.png",
+      "alt": "A mother and young son sitting together in a field of purple lupine flowers.",
+      "description": "Fifteen minute mini sessions are offered seasonally throughout the year. Click below to see what seasonal sessions are currently being offered!",
+      "link": "/seasonal-minis"
+    }
+  ],
   "addons_bg": "/src/assets/uploads/dsc_8732.jpg",
+  "addons_bg_alt": "An alpine tarn reflecting the sky among the rocks of the White Mountains.",
+  "addons_eyebrow": "Add Ons",
+  "addons_heading": "Upgrade your photoshoot experience",
   "addons": [
     {
       "title": "Printed Images",
@@ -14,77 +85,6 @@
     {
       "title": "Events",
       "body": "All edited images are included in the event package at the rate of 30 edited digital images per hour."
-    }
-  ],
-  "addons_heading": "Upgrade your photoshoot experience",
-  "header_eyebrow": "Services & Pricing",
-  "header_intro": "I always accept unique sessions. Contact me to inquire about a personalized session to fit your specific needs!",
-  "addons_bg_alt": "An alpine tarn reflecting the sky among the rocks of the White Mountains.",
-  "addons_eyebrow": "Add Ons",
-  "services": [
-    {
-      "name": "Senior Portraits",
-      "price": "$225",
-      "image": "/src/assets/uploads/dsc_0469.jpg",
-      "alt": "A high school senior in a white dress sitting in a sunlit field of wildflowers.",
-      "description": "A senior portrait session includes 1 hour of coverage at 1-2 locations and 10 edited images. I'd love to get to know your senior, and to make their photos uniquely them! ",
-      "link": ""
-    },
-    {
-      "name": "Couples",
-      "price": "$225",
-      "image": "/src/assets/uploads/dsc_6486-enhanced-nr.jpg",
-      "alt": "A couple embracing in front of a weathered grey barn.",
-      "description": "A couples session includes 1 hour of coverage at 1-2 locations between 2 people and 10 edited images. I would love to capture your love story!",
-      "link": ""
-    },
-    {
-      "name": "Engagement",
-      "price": "$225",
-      "image": "/src/assets/uploads/dsc_2590.jpg",
-      "alt": "A close up of an engaged couple's hands showing the engagement ring.",
-      "description": "An engagement session includes 1 hour of coverage at 1-2 locations  between two people and 10  edited images. There is nothing more I'd rather do than capture this special time in your life as you begin the rest of your lives together! Congratulations on our engagement!",
-      "link": ""
-    },
-    {
-      "name": "Family",
-      "price": "$250",
-      "image": "/src/assets/uploads/dsc_0351-2.jpg",
-      "alt": "A family of four with two young children together outdoors in the mountains.",
-      "description": "A family session includes 1 hour of shooting time for up to 4 people at 1 location and 10 edited images. Each additional person added to the photoshoot is an additional $25. I can't wait to meet your special family!",
-      "link": ""
-    },
-    {
-      "name": "Maternity",
-      "price": "$225",
-      "image": "/src/assets/uploads/dsc_8142.jpg",
-      "alt": "An expecting couple holding an ultrasound photo in a field.",
-      "description": "A maternity session includes 1 hour of coverage at 1 location and 10 edited images. This session includes up to 4 people, and additional people can be added at $25 per person. Congratulations mama!",
-      "link": ""
-    },
-    {
-      "name": "Pet Photography",
-      "price": "$225",
-      "image": "/src/assets/uploads/screenshot-2026-07-09-at-8.34.19 pm.png",
-      "alt": "A woman kissing her small dog outdoors.",
-      "description": "Pet photography includes 1 hour of coverage at 1 location and 10 edited images. This shoot includes 2 people and your pup (up to 2). Additional people may be added at $25 per person. No one is more pet obsessed than me! ",
-      "link": ""
-    },
-    {
-      "name": "Events & Parties",
-      "price": "$300",
-      "image": "/src/assets/uploads/dsc_6653.jpg",
-      "alt": "An elegant event table setup with floral arrangements and greenery.",
-      "description": "Events include 2 hours of coverage at 1 location and all edited images. Whether it's a birthday party, bridal shower, sporting event, or even an anniversary, I'd love to photograph it! Additional event coverage may also be added to your day at $50 per hour.",
-      "link": ""
-    },
-    {
-      "name": "Seasonal Mini Sessions",
-      "price": "Minis & Pay What You Can Minis",
-      "image": "/src/assets/uploads/screenshot-2026-07-06-at-3.06.34 pm.png",
-      "alt": "A mother and young son sitting together in a field of purple lupine flowers.",
-      "description": "Fifteen minute mini sessions are offered seasonally throughout the year. Click below to see what seasonal sessions are currently being offered!",
-      "link": "/seasonal-minis"
     }
   ]
 }
