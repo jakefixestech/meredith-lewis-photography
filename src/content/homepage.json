@@ -1,19 +1,20 @@
 {
+  "hero_image": "/src/assets/uploads/dsc_8909.jpg",
   "hero_image_alt": "An elevated view of a New Hampshire notch with peak autumn foliage above a lake and winding road.",
-  "about_photo": "/src/assets/uploads/screenshot-2026-06-26-at-4.42.35 pm.png",
-  "services_footnote": "Add additional people, extended event coverage, additional edited images, edited images on a mailed flash drive, or 48-hour rush delivery to your session anytime. Please contact me for additional pricing!\n\nSeasonal 15 minute mini sessions run throughout the year. Contact me to see what mini's are currently available in the White Mountains! \n\nDon't see your session available? Please reach out for a quote unique to your session!",
-  "services_heading": "Sessions for every season of life.",
-  "minis_body_after": "mini sessions are so important to me. They are no pressure sessions for all people to have their stories captured no matter the budget. ",
-  "portfolio_blurb": " ",
-  "testimonials_link_href": "/testimonials",
-  "minis_eyebrow": "Photography for everyone",
-  "services_eyebrow": "Services & Pricing",
-  "cta_button_href": "mailto:meredith.lewis2018@gmail.com",
-  "minis_button_label": "See Mini Session Details",
-  "about_photo_alt": "Meredith Lewis at the Mt. Washburn summit sign, camera in hand.",
-  "portfolio_heading": "The Galleries",
-  "cta_image": "/src/assets/uploads/dsc_1746.jpg",
+  "hero_heading": "Capturing candid & heartfelt moments throughout the White Mountains of New Hampshire.",
+  "about_eyebrow": "Hello & welcome",
   "about_heading": "Hi, I'm Meredith!",
+  "about_photo": "/src/assets/uploads/screenshot-2026-06-26-at-4.42.35 pm.png",
+  "about_photo_alt": "Meredith Lewis at the Mt. Washburn summit sign, camera in hand.",
+  "about_paragraphs": [
+    "I'm a New Hampshire based photographer rooted in the picturesque White Mountains. My passion behind the camera is capturing candid, meaningful moments that feel real, and capture the genuine emotion of your story.",
+    "Whether it's updated photos or a big joyful milestone, my goal is to tell your story in a way that feels true to you while keeping my photography approachable and affordable.",
+    "I believe everyone deserves the chance to have their photos taken and I hope you'll give me that chance. Welcome to my website, and to the place I'm lucky to call home!",
+    "-Meredith "
+  ],
+  "portfolio_eyebrow": "Portfolio",
+  "portfolio_heading": "The Galleries",
+  "portfolio_blurb": " ",
   "galleries": [
     {
       "title": "Senior Portraits",
@@ -72,8 +73,49 @@
       "ratio": "aspect-[16/7]"
     }
   ],
-  "portfolio_eyebrow": "Portfolio",
-  "cta_heading": "Let's capture your story.",
+  "services_eyebrow": "Services & Pricing",
+  "services_heading": "Sessions for every season of life.",
+  "services_blurb": "Every one hour photography session includes 10 edited digital images of your choice, hand picked from a private gallery of at least 30 edited images.",
+  "services": [
+    {
+      "name": "Senior Portraits",
+      "price": "$275"
+    },
+    {
+      "name": "Couples",
+      "price": "$275"
+    },
+    {
+      "name": "Engagement",
+      "price": "$275"
+    },
+    {
+      "name": "Family",
+      "price": "$300"
+    },
+    {
+      "name": "Maternity",
+      "price": "$275"
+    },
+    {
+      "name": "Pet Photography",
+      "price": "$250"
+    },
+    {
+      "name": "Events & Parties",
+      "price": "$325"
+    }
+  ],
+  "services_footnote": "Add additional people, extended event coverage, additional edited images, edited images on a mailed flash drive, or 48-hour rush delivery to your session anytime. Please contact me for additional pricing!\n\nSeasonal 15 minute mini sessions run throughout the year. Contact me to see what mini's are currently available in the White Mountains! \n\nDon't see your type of session available? Please reach out for a quote unique to your session needs!",
+  "minis_eyebrow": "Photography for everyone",
+  "minis_heading": "Pay What You Can Mini Sessions",
+  "minis_body_before": "I believe the moments that matter most shouldn't be out of reach. That's why hosting",
+  "minis_body_emphasis": "“Pay What You Can”",
+  "minis_body_after": "mini sessions are so important to me. They are no pressure sessions for all people to have their stories captured no matter the budget. ",
+  "minis_button_label": "See Mini Session Details",
+  "minis_button_href": "/seasonal-minis",
+  "testimonials_eyebrow": "Kind words",
+  "testimonials_heading": "From the people I've photographed.",
   "testimonials": [
     {
       "quote": "Meredith was amazing to work with! She gave us enough direction so we knew the photo she was wanting but left enough room for it to feel natural and capture the essence of the love in our family. She was especially great with our two year old- absolutely nailed singing wheels on the bus to him to keep him smiling and capture his attention! We will definitely get more photos done in the future with her",
@@ -108,54 +150,12 @@
       "author": "Marjorie Brown"
     }
   ],
-  "minis_button_href": "/seasonal-minis",
-  "hero_image": "/src/assets/uploads/dsc_8909.jpg",
-  "cta_image_alt": "A loon stretching its wings on a calm lake, water droplets falling from its feathers.",
-  "cta_button_label": "Get in Touch",
-  "minis_body_emphasis": "“Pay What You Can”",
-  "testimonials_heading": "From the people I've photographed.",
-  "about_paragraphs": [
-    "I'm a New Hampshire based photographer rooted in the picturesque White Mountains. My passion behind the camera is capturing candid, meaningful moments that feel real, and capture the genuine emotion of your story.",
-    "Whether it's updated photos or a big joyful milestone, my goal is to tell your story in a way that feels true to you while keeping my photography approachable and affordable.",
-    "I believe everyone deserves the chance to have their photos taken and I hope you'll give me that chance. Welcome to my website, and to the place I'm lucky to call home!",
-    "-Meredith "
-  ],
-  "about_eyebrow": "Hello & welcome",
-  "minis_body_before": "I believe the moments that matter most shouldn't be out of reach. That's why hosting",
-  "services_blurb": "Every one hour photography session includes 10 edited digital images of your choice, hand picked from a private gallery of at least 30 edited images.",
   "testimonials_link_label": "Read more kind words",
+  "testimonials_link_href": "/testimonials",
+  "cta_image": "/src/assets/uploads/dsc_1746.jpg",
+  "cta_image_alt": "A loon stretching its wings on a calm lake, water droplets falling from its feathers.",
+  "cta_heading": "Let's capture your story.",
   "cta_text": "Whether it's a milestone, a celebration, or an ordinary day worth remembering, I'd love to hear from you! ",
-  "hero_heading": "Capturing candid & heartfelt moments throughout the White Mountains of New Hampshire.",
-  "services": [
-    {
-      "name": "Senior Portraits",
-      "price": "$225"
-    },
-    {
-      "name": "Couples",
-      "price": "$225"
-    },
-    {
-      "name": "Engagement",
-      "price": "$225"
-    },
-    {
-      "name": "Family",
-      "price": "$250"
-    },
-    {
-      "name": "Maternity",
-      "price": "$225"
-    },
-    {
-      "name": "Pet Photography",
-      "price": "$225"
-    },
-    {
-      "name": "Events & Parties",
-      "price": "$300"
-    }
-  ],
-  "testimonials_eyebrow": "Kind words",
-  "minis_heading": "Pay What You Can Mini Sessions"
+  "cta_button_label": "Get in Touch",
+  "cta_button_href": "mailto:meredith.lewis2018@gmail.com"
 }
